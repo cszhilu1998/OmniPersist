@@ -22,6 +22,8 @@
   &nbsp;
   <a href="https://omnipersist.github.io/"><img width="79" height="20" src="https://img.shields.io/badge/Project_Page-green" alt="Project Page"></a>
   &nbsp;
+  <a href="https://huggingface.co/papers/2611.32473"><img width="140" height="20" src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Paper-yellow" alt="Hugging Face Paper"></a>
+  &nbsp;
   <a href="https://visitor-badge.laobi.icu/"><img height="20" src="https://visitor-badge.laobi.icu/badge?page_id=cszhilu1998.OmniPersist&amp;left_color=%23555&amp;right_color=%232563EB&amp;radius=3&amp;height=20" alt="Visitor count"></a>
 </p>
 
@@ -30,6 +32,12 @@
 OmniPersist is a single-stage video diffusion framework for camera-controlled world modeling. It jointly generates perspective video and a temporally sparse 360° panoramic stream so that moving subjects can continue evolving outside the camera's field of view and remain consistent when the camera returns.
 
 Given a text prompt, an observed perspective image or video prefix, and a camera trajectory with known intrinsics, the model predicts both streams in a single denoising process. It requires no initial panoramic image, auxiliary depth input, or auxiliary generative model at inference.
+
+## Video Demo
+
+[![OmniPersist demo video](assets/OmniPersist_Demo-preview.jpg)](https://github.com/cszhilu1998/OmniPersist/blob/master/assets/OmniPersist_Demo.mp4)
+
+[Watch the demo](https://github.com/cszhilu1998/OmniPersist/blob/master/assets/OmniPersist_Demo.mp4) · [Download MP4](https://github.com/cszhilu1998/OmniPersist/raw/refs/heads/master/assets/OmniPersist_Demo.mp4)
 
 ## Key Features
 

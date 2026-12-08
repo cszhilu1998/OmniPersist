@@ -27,6 +27,8 @@
   <a href="https://visitor-badge.laobi.icu/"><img height="20" src="https://visitor-badge.laobi.icu/badge?page_id=cszhilu1998.OmniPersist&amp;left_color=%23555&amp;right_color=%232563EB&amp;radius=3&amp;height=20" alt="Visitor count"></a>
 </p>
 
+https://github.com/user-attachments/assets/0b1969e5-adff-4b53-ac19-f924df07fc72
+
 ## Overview
 
 OmniPersist is a single-stage video diffusion framework for camera-controlled world modeling. It jointly generates perspective video and a temporally sparse 360° panoramic stream so that moving subjects can continue evolving outside the camera's field of view and remain consistent when the camera returns.
